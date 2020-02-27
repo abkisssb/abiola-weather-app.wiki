@@ -1,6 +1,6 @@
 
-                                            WEATHER WEB APPLICATION PROJECT
-                                                   (USING React Js)
+                                          **  WEATHER WEB APPLICATION PROJECT**
+                                                   **(USING React Js)**
 
 
                                                  **Introduction:** 
